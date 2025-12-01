@@ -38,24 +38,3 @@ python3 -m http.server 8000
 
 
 
-
-
-
-
-
-
-Uso pessoal/educacional.-------Licença- Ajuste cores e variáveis em `styles.css`.- Edite o array `questions` em `script.js` para trocar perguntas.--------------Personalização- README.md- script.js- styles.css- index.html---------------------Estrutura de arquivosEstrutura de arquivos
----------------------
-- index.html
-- styles.css
-- script.js
-- README.md
-
-Personalização
---------------
-- Edite o array `questions` em `script.js` para trocar perguntas.
-- Ajuste cores e variáveis em `styles.css`.
-
-Licença
--------
-Uso pessoal/educacional.
