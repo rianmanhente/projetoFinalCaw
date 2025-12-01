@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Quiz Educativo</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<main class="container">
+<h1>Quiz Educativo</h1>
+
+
+<!-- Área do placar -->
+<div id="score" class="score">Acertos: 0 / 0</div>
+
+
+<!-- Área da pergunta -->
+<section id="quiz" class="quiz">
+<p id="question" class="question">Carregando pergunta...</p>
+
+
+<div id="choices" class="choices">
+<!-- Botões das alternativas serão injetados aqui -->
+</div>
+
+
+<div class="controls">
+<button id="nextBtn" class="btn" disabled>Próxima</button>
+</div>
+</section>
+
+
+<!-- Tela final -->
+<section id="result" class="result hidden">
+<h2>Resultado</h2>
+<p id="resultText"></p>
+<button id="restartBtn" class="btn">Reiniciar</button>
+</section>
+
+
+<footer class="footer">Feito com HTML5, CSS e JavaScript.</footer>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
