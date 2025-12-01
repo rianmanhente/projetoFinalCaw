@@ -14,8 +14,8 @@ Como executar
 --------------
 1. Clone o repositório:epositório:
    ```bash
-   git clone https://github.com/SEU_USUARIO/SEU_REPO.gitb.com/SEU_USUARIO/SEU_REPO.git
-   cd SEU_REPO   cd SEU_REPO
+   git clone https://github.com/rianmanhente/projetoFinalCaw.git
+
    ```
 2. Abra a pasta no VS Code:ta no VS Code:
    ```bash
@@ -30,27 +30,6 @@ python3 -m http.server 8000
 # então abra http://localhost:8000 no navegadorra http://localhost:8000 no navegadorra http://localhost:8000 no navegador
 ```
 
-Verificando problemas
--------------------------------------------
-- Abra o console do navegador (F12 / ⌥⌘I) para mensagens de erro JS.(F12 / ⌥⌘I) para mensagens de erro JS.(F12 / ⌥⌘I) para mensagens de erro JS.
-- Confirme que `index.html` referencia `styles.css` e `script.js`.irme que `index.html` referencia `styles.css` e `script.js`.irme que `index.html` referencia `styles.css` e `script.js`.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Uso pessoal/educacional.-------Licença- Ajuste cores e variáveis em `styles.css`.- Edite o array `questions` em `script.js` para trocar perguntas.--------------Personalização- README.md- script.js- styles.css- index.html---------------------Estrutura de arquivos
 
 
 
